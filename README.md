@@ -1,16 +1,23 @@
-## Hi there 👋
+PREVIEW
 
-<!--
-**shivaramgopishetti99/shivaramgopishetti99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💫 About Me:
+🔭 I’m currently working on Data Science and Data Analytics projects
+👥 I’m looking to collaborate on Data Science and Data Analytics projects
+🤝 I’m looking for help with Building real-world Data Science and Analytics skills
+🏆 I’m currently learning Python, SQL, Excel, Power BI, and Machine Learning
+💬 Ask me about Data Science, Data Analytics, Python, SQL, and Power BI
+⚡ Fun fact I enjoy learning new technologies and solving real-world problems
 
-Here are some ideas to get you started:
+🌐 Socials:
+LinkedIn email
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Tech Stack:
+R Python Java Flask Streamlit Django NodeJS Spring Firebase MySQL Supabase MongoDB Matplotlib mlflow NumPy Pandas Plotly PyTorch scikit-learn Scipy TensorFlow Keras Git GitHub Actions
+
+📊 GitHub Stats:
+
+
+
+
+
+
